@@ -1,0 +1,122 @@
+/* === BELEZA THEME – Rose & Graphite === */
+:root {
+  --primary: #b87880;
+  --primary-light: #f5dde0;
+  --primary-dark: #7a4a52;
+  --accent: #c9929a;
+  --graphite: #3a3535;
+  --graphite-light: #5c5050;
+  --off-white: #faf7f7;
+  --card-bg: #fff;
+  --border: rgba(184,120,128,0.18);
+  --section-alt: #fdf5f5;
+}
+
+body.beleza-theme {
+  background: var(--off-white);
+  color: var(--graphite);
+}
+
+/* HEADER accent */
+.beleza-theme .header-nav a:hover { color: var(--primary); }
+.beleza-theme .header-back:hover { color: var(--primary-dark); }
+
+/* HERO */
+.beleza-theme .hero {
+  background:
+    radial-gradient(ellipse at 70% 60%, rgba(201,146,154,0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at 15% 40%, rgba(245,221,224,0.3) 0%, transparent 45%),
+    var(--off-white);
+}
+
+.beleza-theme .hero__overlay {
+  background: linear-gradient(135deg, rgba(245,221,224,0.25) 0%, transparent 60%);
+}
+
+.beleza-theme .hero__eyebrow { color: var(--primary-dark); }
+
+.beleza-theme .hero__title { color: var(--graphite); }
+.beleza-theme .hero__title em { color: var(--primary); }
+
+.beleza-theme .hero__desc { color: var(--graphite-light); }
+
+.beleza-theme .hero__cta {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(184,120,128,0.35);
+}
+
+.beleza-theme .hero__cta:hover {
+  background: var(--primary-dark);
+  box-shadow: 0 8px 30px rgba(122,74,82,0.4);
+  transform: translateY(-2px);
+}
+
+/* SECTIONS */
+.beleza-theme .section-label { color: var(--primary-dark); }
+.beleza-theme .section-title em { color: var(--primary); }
+.beleza-theme .section--alt { background: var(--section-alt); }
+
+/* ANCHORS */
+.beleza-theme .anchor-btn {
+  border-color: var(--primary);
+  color: var(--primary-dark);
+  background: transparent;
+}
+
+.beleza-theme .anchor-btn:hover {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(184,120,128,0.3);
+}
+
+/* CATEGORY */
+.beleza-theme .category-title {
+  color: var(--graphite);
+  border-color: var(--primary-light);
+}
+
+.beleza-theme .category-title svg { stroke: var(--primary); }
+
+/* SERVICE CARDS */
+.beleza-theme .service-card {
+  background: var(--card-bg);
+  border-color: var(--border);
+}
+
+.beleza-theme .service-card:hover {
+  border-color: rgba(184,120,128,0.35);
+}
+
+.beleza-theme .svc-img-ph--1 { background: rgba(245,221,224,0.5); }
+.beleza-theme .svc-img-ph--2 { background: rgba(201,146,154,0.2); }
+.beleza-theme .svc-img-ph--3 { background: rgba(245,235,220,0.5); }
+.beleza-theme .svc-img-ph--4 { background: rgba(224,210,230,0.4); }
+.beleza-theme .svc-img-ph--5 { background: rgba(235,245,235,0.5); }
+
+.beleza-theme .service-card h4 { color: var(--primary-dark); }
+
+/* CONTACT */
+.beleza-theme .contact-card {
+  background: var(--card-bg);
+  border-color: var(--border);
+}
+
+/* FOOTER */
+.beleza-theme .site-footer {
+  background: var(--graphite);
+  color: rgba(255,255,255,0.55);
+}
+
+.beleza-theme .footer-back { color: rgba(255,255,255,0.5); }
+.beleza-theme .footer-back:hover { color: rgba(255,255,255,0.9); }
+
+/* Decorative top border on sections */
+.beleza-theme .section + .section::before {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: var(--primary-light);
+  margin: 0 auto -1rem;
+}

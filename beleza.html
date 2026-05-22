@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darcia Kniess – Beleza e Saúde</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/portal.css">
+  <link rel="stylesheet" href="assets/css/beleza.css">
+</head>
+<body class="beleza-theme">
+
+  <!-- HEADER / NAV -->
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="header-back" title="Voltar à página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    </a>
+    <div class="header-logo">
+      <img src="assets/images/belezaSaude.png" alt="Darcia Kniess Beleza e Saúde">
+    </div>
+    <nav class="header-nav">
+      <a href="#servicos">Serviços</a>
+      <a href="#promocoes">Promoções</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#servicos"  onclick="closeMobileNav()">Serviços</a>
+    <a href="#promocoes" onclick="closeMobileNav()">Promoções</a>
+    <a href="#contato"   onclick="closeMobileNav()">Contato</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero hero--beleza">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Studio</p>
+      <h1 class="hero__title">Darcia Kniess<br><em>Beleza &amp; Saúde</em></h1>
+      <p class="hero__desc">
+        Porque você merece um espaço onde beleza e bem‑estar se encontram.<br>
+        Qualidade, cuidado e atenção em cada detalhe – porque você é única.
+      </p>
+      <a href="#servicos" class="hero__cta">Conhecer Serviços</a>
+    </div>
+    <div class="hero__flowers" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" opacity="0.18">
+        <circle cx="100" cy="100" r="90" stroke="#c9929a" stroke-width="1"/>
+        <path d="M100 30 Q120 65 100 100 Q80 65 100 30Z" fill="#c9929a"/>
+        <path d="M170 100 Q135 120 100 100 Q135 80 170 100Z" fill="#c9929a"/>
+        <path d="M100 170 Q80 135 100 100 Q120 135 100 170Z" fill="#c9929a"/>
+        <path d="M30 100 Q65 80 100 100 Q65 120 30 100Z" fill="#c9929a"/>
+        <circle cx="100" cy="100" r="12" fill="#c9929a"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">O que oferecemos</p>
+        <h2 class="section-title">Nossos <em>Serviços</em></h2>
+        <p class="section-sub">Navegue pelas categorias e encontre o cuidado perfeito para você</p>
+      </div>
+
+      <!-- Anchors -->
+      <div class="service-anchors">
+        <a href="#cabelo" class="anchor-btn">✦ Cabelo</a>
+        <a href="#estetica" class="anchor-btn">✦ Estética</a>
+        <a href="#massagens" class="anchor-btn">✦ Massagens</a>
+      </div>
+
+      <!-- CABELO -->
+      <div class="service-category" id="cabelo">
+        <h3 class="category-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+          Beleza &amp; Cabelo
+        </h3>
+        <div class="services-grid">
+
+          <div class="service-card" id="alisamento">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--1"><img src="images/alisa.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+              <div class="svc-img-ph svc-img-ph--2"><img src="images/alisa2.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+            </div>
+            <h4>Alisamento Definitivo</h4>
+            <p>Transforme seus fios com o alisamento definitivo. Técnica avançada que elimina os fios ondulados ou crespos, garantindo um cabelo liso, brilhoso e de fácil manutenção por longos meses.</p>
+          </div>
+
+          <div class="service-card" id="corte">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--3"><img src="images/corte.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+              <div class="svc-img-ph svc-img-ph--4"><img src="images/corte2.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+            </div>
+            <h4>Corte</h4>
+            <p>Do clássico ao moderno, nossos cortes são pensados para valorizar o seu rosto e estilo de vida. Cada tesoura é guiada com precisão e afeto.</p>
+          </div>
+
+          <div class="service-card" id="escova">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--5"><img src="images/escova.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+              <div class="svc-img-ph svc-img-ph--1"><img src="images/escova2.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+            </div>
+            <h4>Escova</h4>
+            <p>Escova modeladora que deixa os fios sedosos, com brilho e volume controlado. Ideal para o dia a dia ou ocasiões especiais.</p>
+          </div>
+
+          <div class="service-card" id="mechas">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--2"><img src="images/luzes.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+              <div class="svc-img-ph svc-img-ph--3"><img src="images/luzes2.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+            </div>
+            <h4>Mechas &amp; Luzes</h4>
+            <p>Técnicas de mechas e luzes para iluminar e dar profundidade aos seus cabelos. Realçamos o que há de mais bonito em você com colorações personalizadas.</p>
+          </div>
+
+          <div class="service-card" id="coloracao">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--4"><img src="images/coloracao.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+              <div class="svc-img-ph svc-img-ph--5"><img src="images/coloracao2.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+            </div>
+            <h4>Coloração</h4>
+            <p>Renovamos sua cor com produtos de alta qualidade que respeitam a saúde dos fios. Do cobrimento de brancos a transformações radicais de cor.</p>
+          </div>
+
+          <div class="service-card" id="progressiva">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--1"><img src="images/progressiva.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+              <div class="svc-img-ph svc-img-ph--2"><img src="images/progressiva2.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+            </div>
+            <h4>Progressiva</h4>
+            <p>Progressiva de alto desempenho que reduz o volume, elimina o frizz e garante cabelos lisos por meses, sem agredir a estrutura dos fios.</p>
+          </div>
+
+          <div class="service-card" id="hidratacao-cabelo">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--3">💧</div>
+              <div class="svc-img-ph svc-img-ph--4">🌿</div>
+            </div>
+            <h4>Hidratação</h4>
+            <p>Reposição profunda de umidade para fios opacos e ressecados. Seu cabelo volta à vida com maciez, brilho e elasticidade renovados.</p>
+          </div>
+
+          <div class="service-card" id="botox-capilar">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--5"><img src="images/hidra.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+              <div class="svc-img-ph svc-img-ph--1"><img src="images/hidra2.jpg" style="width: 80px;height: 80px;object-fit: cover;border-radius: 50%;"></div>
+            </div>
+            <h4>Botox Capilar</h4>
+            <p>Tratamento intensivo que preenche os fios danificados, devolvendo maciez e selamento das cutículas. Resultado imediato e duradouro.</p>
+          </div>
+
+          <div class="service-card" id="ozonio-cabelo">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--2">🫧</div>
+              <div class="svc-img-ph svc-img-ph--3">💚</div>
+            </div>
+            <h4>Ozônio Terapia</h4>
+            <p>Tecnologia de ponta que utiliza ozônio para tratar o couro cabeludo, combater fungos, estimular a circulação e fortalecer os fios.</p>
+          </div>
+
+          <div class="service-card" id="cauterizacao">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--4">🔥</div>
+              <div class="svc-img-ph svc-img-ph--5">💇‍♀️</div>
+            </div>
+            <h4>Cauterização</h4>
+            <p>Processo de reconstrução profunda que sela as cutículas e repõe a queratina perdida, deixando os fios resistentes, lisos e com brilho intenso.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ESTÉTICA -->
+      <div class="service-category" id="estetica">
+        <h3 class="category-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          Estética
+        </h3>
+        <div class="services-grid">
+
+          <div class="service-card" id="facial">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--1">🧖‍♀️</div>
+              <div class="svc-img-ph svc-img-ph--3">✨</div>
+            </div>
+            <h4>Estética Facial</h4>
+            <p>Tratamentos personalizados para a pele do rosto: limpeza profunda, hidratação, esfoliação e protocolos anti-envelhecimento que revelam sua pele mais luminosa.</p>
+          </div>
+
+          <div class="service-card" id="maquiagem">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--2">💄</div>
+              <div class="svc-img-ph svc-img-ph--4">🌹</div>
+            </div>
+            <h4>Maquiagem</h4>
+            <p>Maquiagem social, para festas ou produções especiais. Realçamos sua beleza natural com técnicas profissionais e produtos de alta performance.</p>
+          </div>
+
+          <div class="service-card" id="depilacao">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--5">🌸</div>
+              <div class="svc-img-ph svc-img-ph--1">💫</div>
+            </div>
+            <h4>Depilação</h4>
+            <p>Pele suave e livre de pelos com técnicas seguras e eficientes. Utilizamos cera ou outros métodos adequados para cada tipo de pele.</p>
+          </div>
+
+          <div class="service-card" id="botox-face">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--2">💉</div>
+              <div class="svc-img-ph svc-img-ph--3">✨</div>
+            </div>
+            <h4>Botox</h4>
+            <p>Aplicação de botox estético para suavizar linhas de expressão e rugas, devolvendo uma aparência jovem e descansada com resultados naturais.</p>
+          </div>
+
+          <div class="service-card" id="manicure">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--4">💅</div>
+              <div class="svc-img-ph svc-img-ph--5">🌷</div>
+            </div>
+            <h4>Manicure &amp; Pedicure</h4>
+            <p>Cuide das suas mãos e pés com carinho e profissionalismo. Esmaltação, modelagem, cutículas e o toque final que completa qualquer look.</p>
+          </div>
+
+          <div class="service-card" id="sobrancelhas">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--1">🎯</div>
+              <div class="svc-img-ph svc-img-ph--2">✦</div>
+            </div>
+            <h4>Design de Sobrancelhas</h4>
+            <p>O olhar diz tudo. Com design de sobrancelhas fazemos o mapeamento ideal para o seu rosto, valorizando seu olhar e expressão.</p>
+          </div>
+
+          <div class="service-card" id="micropig">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--3">🖊️</div>
+              <div class="svc-img-ph svc-img-ph--4">✨</div>
+            </div>
+            <h4>Micropigmentação</h4>
+            <p>Técnica semipermanente para definir e preencher sobrancelhas, contorno labial ou delineado. Acorde sempre maquiada e impecável.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- MASSAGENS -->
+      <div class="service-category" id="massagens">
+        <h3 class="category-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          Massagens &amp; Bem‑Estar
+        </h3>
+        <div class="services-grid">
+
+          <div class="service-card" id="escalda">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--5">🦶</div>
+              <div class="svc-img-ph svc-img-ph--1">♨️</div>
+            </div>
+            <h4>Escalda Pés</h4>
+            <p>Banho relaxante com ervas aromáticas que alivia cansaço, melhora a circulação e proporciona um momento de puro bem‑estar para seus pés.</p>
+          </div>
+
+          <div class="service-card" id="relaxante">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--2">🌿</div>
+              <div class="svc-img-ph svc-img-ph--3">😌</div>
+            </div>
+            <h4>Massagem Relaxante</h4>
+            <p>Técnica suave que alivia tensões musculares, reduz o estresse e promove uma sensação profunda de relaxamento e equilíbrio.</p>
+          </div>
+
+          <div class="service-card" id="massoterapia">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--4">🌀</div>
+              <div class="svc-img-ph svc-img-ph--5">✨</div>
+            </div>
+            <h4>Massoterapia</h4>
+            <p>Terapia manual completa que trabalha musculatura profunda, melhora postura e combate dores crônicas com movimentos terapêuticos precisos.</p>
+          </div>
+
+          <div class="service-card" id="ventosa">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--1">🪔</div>
+              <div class="svc-img-ph svc-img-ph--2">💜</div>
+            </div>
+            <h4>Ventosaterapia</h4>
+            <p>Técnica milenar que utiliza copos de sucção para liberar tensões, melhorar a circulação e desintoxicar o organismo de forma natural.</p>
+          </div>
+
+          <div class="service-card" id="auriculoterapia">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--3">🌸</div>
+              <div class="svc-img-ph svc-img-ph--4">⚖️</div>
+            </div>
+            <h4>Auriculoterapia</h4>
+            <p>Terapia que atua em pontos específicos da orelha para tratar dores, ansiedade, insônia e diversas condições de saúde de forma holística.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROMOÇÕES -->
+  <section class="section section--alt" id="promocoes">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Ofertas Especiais</p>
+        <h2 class="section-title">Pro<em>moções</em></h2>
+        <p class="section-sub">Acompanhe nossas promoções da semana</p>
+      </div>
+      <div class="flyers-grid">
+        <div class="flyer-wrap">
+          <img src="assets/images/flayer1.jpeg" alt="Promoção Dia das Mães – Combos Relaxantes" loading="lazy">
+        </div>
+        <div class="flyer-wrap">
+          <img src="assets/images/flayer2.jpeg" alt="Promoção Especial Dia das Mães" loading="lazy">
+        </div>
+        <div class="flyer-wrap">
+          <img src="assets/images/flayer3.jpeg" alt="Promoção Especial – Combos" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Venha nos visitar</p>
+        <h2 class="section-title">Con<em>tato</em></h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Endereço</h4>
+              <p>Rua Bem‑Te‑Vi, 449<br>Bairro Costa e Silva<br>Joinville / SC</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Telefone</h4>
+              <p>(47) 3473‑7518</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p><a href="https://wa.me/554734737518" target="_blank" rel="noopener">(47) 3473‑7518</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Horário de Atendimento</h4>
+              <p>Seg – Sex: 09h às 19h<br>Sábado: 09h às 17h</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.8!2d-48.8489!3d-26.3044!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sRua%20Bem-Te-Vi%2C%20449%2C%20Costa%20e%20Silva%2C%20Joinville%2C%20SC!5e0!3m2!1spt-BR!2sbr!4v1"
+            width="100%" height="100%"
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Studio Darcia Kniess">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <img src="assets/images/belezaSaude.png" alt="Darcia Kniess Beleza e Saúde" class="footer-logo">
+    <p>© 2025 Darcia Kniess Beleza e Saúde · Todos os direitos reservados</p>
+    <a href="index.html" class="footer-back">← Voltar ao início</a>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/5547999210628" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="assets/js/portal.js"></script>
+</body>
+</html>

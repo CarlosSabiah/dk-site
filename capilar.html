@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto Capilar – Darcia Kniess</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/portal.css">
+  <link rel="stylesheet" href="assets/css/capilar.css">
+</head>
+<body class="capilar-theme">
+
+  <!-- HEADER / NAV -->
+  <header class="site-header" id="siteHeader">
+    <a href="index.html" class="header-back" title="Voltar à página inicial">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+    </a>
+    <div class="header-logo">
+      <img src="assets/images/instituto.png" alt="Instituto Capilar Darcia Kniess">
+    </div>
+    <nav class="header-nav">
+      <a href="#servicos">Serviços</a>
+      <a href="#promocoes">Promoções</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#servicos"  onclick="closeMobileNav()">Serviços</a>
+    <a href="#promocoes" onclick="closeMobileNav()">Promoções</a>
+    <a href="#contato"   onclick="closeMobileNav()">Contato</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero hero--capilar">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Instituto</p>
+      <h1 class="hero__title">Darcia Kniess<br><em>Instituto Capilar</em></h1>
+      <p class="hero__desc">
+        Tecnologia avançada e produtos de alta performance para a recuperação real dos seus cabelos.<br>
+        Devolvemos força, brilho e autoestima — com ciência, cuidado e compromisso.
+      </p>
+      <a href="#servicos" class="hero__cta">Conhecer Tratamentos</a>
+    </div>
+    <div class="hero__flowers" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" opacity="0.18">
+        <circle cx="100" cy="100" r="90" stroke="#9b89c4" stroke-width="1"/>
+        <path d="M100 20 Q130 60 100 100 Q70 60 100 20Z" fill="#9b89c4"/>
+        <path d="M180 100 Q140 130 100 100 Q140 70 180 100Z" fill="#9b89c4"/>
+        <path d="M100 180 Q70 140 100 100 Q130 140 100 180Z" fill="#9b89c4"/>
+        <path d="M20 100 Q60 70 100 100 Q60 130 20 100Z" fill="#9b89c4"/>
+        <circle cx="100" cy="100" r="14" fill="#9b89c4"/>
+        <circle cx="100" cy="60" r="5" fill="#9b89c4" opacity="0.5"/>
+        <circle cx="140" cy="100" r="5" fill="#9b89c4" opacity="0.5"/>
+        <circle cx="100" cy="140" r="5" fill="#9b89c4" opacity="0.5"/>
+        <circle cx="60" cy="100" r="5" fill="#9b89c4" opacity="0.5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Tratamentos Especializados</p>
+        <h2 class="section-title">Nossos <em>Tratamentos</em></h2>
+        <p class="section-sub">Protocolos científicos e personalizados para a saúde real dos seus fios</p>
+      </div>
+
+      <!-- Anchors -->
+      <div class="service-anchors">
+        <a href="#hidratacao" class="anchor-btn">✦ Hidratação</a>
+        <a href="#reconstrucao" class="anchor-btn">✦ Reconstrução</a>
+        <a href="#terapias" class="anchor-btn">✦ Terapias</a>
+        <a href="#tecnologia" class="anchor-btn">✦ Alta Tecnologia</a>
+      </div>
+
+      <!-- HIDRATAÇÃO E NUTRIÇÃO -->
+      <div class="service-category" id="hidratacao">
+        <h3 class="category-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          Hidratação &amp; Nutrição
+        </h3>
+        <div class="services-grid">
+
+          <div class="service-card" id="hid-hidratacao">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--1">💧</div>
+              <div class="svc-img-ph svc-img-ph--2">🌿</div>
+            </div>
+            <h4>Hidratação Profunda</h4>
+            <p>Reposição intensiva de umidade para fios ressecados e quebradiços. Utilizamos máscaras de alta concentração que penetram nas camadas internas dos fios, devolvendo maciez, brilho e elasticidade.</p>
+          </div>
+
+          <div class="service-card" id="hid-nutricao">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--3">🫒</div>
+              <div class="svc-img-ph svc-img-ph--4">✨</div>
+            </div>
+            <h4>Nutrição Capilar</h4>
+            <p>Reposição de lipídeos e óleos essenciais para cabelos porosos e com excesso de tratamentos químicos. A nutrição lacra as cutículas e restaura o peso natural dos fios.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- RECONSTRUÇÃO -->
+      <div class="service-category" id="reconstrucao">
+        <h3 class="category-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+          Reconstrução &amp; Cauterização
+        </h3>
+        <div class="services-grid">
+
+          <div class="service-card" id="rec-reconstrucao">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--5">🧬</div>
+              <div class="svc-img-ph svc-img-ph--1">💪</div>
+            </div>
+            <h4>Reconstrução Capilar</h4>
+            <p>Reposição de proteínas e queratina para fios extremamente danificados por processos químicos ou mecânicos. Devolvemos a estrutura interna do fio, combatendo a porosidade excessiva.</p>
+          </div>
+
+          <div class="service-card" id="rec-cauterizacao">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--2">🔬</div>
+              <div class="svc-img-ph svc-img-ph--3">✨</div>
+            </div>
+            <h4>Cauterização Capilar</h4>
+            <p>Processo de selamento das cutículas com proteínas termicamente ativadas. Resultado imediato em cabelos opacos: brilho intenso, maciez e redução do volume.</p>
+          </div>
+
+          <div class="service-card" id="rec-cronograma">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--4">📋</div>
+              <div class="svc-img-ph svc-img-ph--5">🗓️</div>
+            </div>
+            <h4>Cronograma Capilar</h4>
+            <p>Planejamento personalizado de tratamentos sequenciais (hidratação, nutrição e reconstrução) para recuperar progressivamente a saúde dos seus cabelos com resultados duradouros.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TERAPIAS -->
+      <div class="service-category" id="terapias">
+        <h3 class="category-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"><path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+          Terapias Capilares
+        </h3>
+        <div class="services-grid">
+
+          <div class="service-card" id="ter-terapia">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--1">🌀</div>
+              <div class="svc-img-ph svc-img-ph--2">💜</div>
+            </div>
+            <h4>Terapia Capilar</h4>
+            <p>Protocolo completo de tratamento que combina técnicas e ativos específicos para o diagnóstico do seu fio. Cada terapia é personalizada após avaliação da saúde capilar.</p>
+          </div>
+
+          <div class="service-card" id="ter-microagulhamento">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--3">🎯</div>
+              <div class="svc-img-ph svc-img-ph--4">🔬</div>
+            </div>
+            <h4>Microagulhamento Capilar</h4>
+            <p>Técnica que utiliza microagulhas para estimular a circulação no couro cabeludo, favorecendo a penetração de ativos e promovendo o crescimento capilar em casos de queda.</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ALTA TECNOLOGIA -->
+      <div class="service-category" id="tecnologia">
+        <h3 class="category-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="22"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          Alta Tecnologia
+        </h3>
+        <div class="services-grid">
+
+          <div class="service-card" id="tec-minoxidil">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--5">💊</div>
+              <div class="svc-img-ph svc-img-ph--1">🌱</div>
+            </div>
+            <h4>Minoxidil ou Finasterida</h4>
+            <p>Aplicação orientada de tratamentos tópicos reconhecidos clinicamente para combate à queda de cabelo e estímulo ao crescimento. Protocolo acompanhado e personalizado para cada paciente.</p>
+          </div>
+
+          <div class="service-card" id="tec-laser">
+            <div class="service-card__imgs">
+              <div class="svc-img-ph svc-img-ph--2">🔆</div>
+              <div class="svc-img-ph svc-img-ph--3">⚡</div>
+            </div>
+            <h4>Laser Capilar</h4>
+            <p>Fototerapia com laser de baixa intensidade que estimula os folículos capilares, aumenta a circulação sanguínea no couro cabeludo e potencializa o crescimento dos fios de forma não invasiva.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROMOÇÕES -->
+  <section class="section section--alt" id="promocoes">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Ofertas Especiais</p>
+        <h2 class="section-title">Pro<em>moções</em></h2>
+        <p class="section-sub">Acompanhe nossas promoções da semana</p>
+      </div>
+      <div class="flyers-grid">
+        <div class="flyer-wrap">
+          <img src="assets/images/flayer1.jpeg" alt="Promoção Dia das Mães – Combos Relaxantes" loading="lazy">
+        </div>
+        <div class="flyer-wrap">
+          <img src="assets/images/flayer2.jpeg" alt="Promoção Especial Dia das Mães" loading="lazy">
+        </div>
+        <div class="flyer-wrap">
+          <img src="assets/images/flayer3.jpeg" alt="Promoção Especial – Combos" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Venha nos visitar</p>
+        <h2 class="section-title">Con<em>tato</em></h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Endereço</h4>
+              <p>Rua Bem‑Te‑Vi, 449<br>Bairro Costa e Silva<br>Joinville / SC</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Telefone</h4>
+              <p>(47) 3473‑7518</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">💬</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p><a href="https://wa.me/554734737518" target="_blank" rel="noopener">(47) 3473‑7518</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Horário de Atendimento</h4>
+              <p>Seg – Sex: 09h às 19h<br>Sábado: 09h às 17h</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.8!2d-48.8489!3d-26.3044!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sRua%20Bem-Te-Vi%2C%20449%2C%20Costa%20e%20Silva%2C%20Joinville%2C%20SC!5e0!3m2!1spt-BR!2sbr!4v1"
+            width="100%" height="100%"
+            style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localização Instituto Capilar Darcia Kniess">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <img src="assets/images/instituto.png" alt="Instituto Capilar Darcia Kniess" class="footer-logo">
+    <p>© 2025 Instituto Capilar Darcia Kniess · Todos os direitos reservados</p>
+    <a href="index.html" class="footer-back">← Voltar ao início</a>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/5547999210628" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Falar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="assets/js/portal.js"></script>
+</body>
+</html>
